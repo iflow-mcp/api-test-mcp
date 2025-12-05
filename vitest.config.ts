@@ -15,7 +15,7 @@ export default defineConfig({
     // 钩子超时时间
     hookTimeout: 10000,
     // 测试报告
-    reporter: ['verbose', 'json'],
+    reporters: ['verbose', 'json'],
     // 覆盖率配置
     coverage: {
       provider: 'v8',

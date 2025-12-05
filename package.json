@@ -1,5 +1,5 @@
 {
-  "name": "api-test-mcp",
+  "name": "@iflow-mcp/api-test-mcp",
   "type": "module",
   "license": "MIT",
   "author": {
@@ -11,6 +11,9 @@
     "fastmcp",
     "api-test"
   ],
+  "bin": {
+    "api-test-mcp": "dist/src/stdio.js"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "dev-web": "tsx watch src/hono.ts",
